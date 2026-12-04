@@ -1,0 +1,12 @@
+{
+  "build_id": "5002",
+  "suite": "web-e2e",
+  "branch": "main",
+  "commit_sha": "b41d9e07a2c1",
+  "environment": {"browser": "Chrome", "browser_version": "127.0.1", "os": "macOS"},
+  "tests": [
+    {"name": "login::valid user", "status": "passed", "duration_ms": 1700},
+    {"name": "cart::remove item", "status": "passed", "duration_ms": 850},
+    {"name": "checkout::saves card", "status": "passed", "duration_ms": 2100}
+  ]
+}
